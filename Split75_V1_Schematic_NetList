@@ -1,0 +1,583 @@
+Netlist
+
+Exported from Split75_Schematic v34.sch at 2026-03-01 11:26 AM
+
+EAGLE Version 9.7.0 Copyright (c) 1988-2026 Autodesk, Inc.
+
+Net                Part              Pad      Pin        Sheet
+
+N$60               R105              1        1          1
+                   U$2               DRAIN    DRAIN      1
+
+N$61               D1                2        A          1
+                   R_C0_R0_F7        SOC_1    SOC_1      1
+
+N$62               D2                2        A          1
+                   R_C0_R1_7         SOC_1    SOC_1      1
+
+N$63               D3                2        A          1
+                   R_C0_R2_Y         SOC_1    SOC_1      1
+
+N$64               D4                2        A          1
+                   R_C0_R3_H         SOC_1    SOC_1      1
+
+N$65               D5                2        A          1
+                   R_C0_R4_N         SOC_1    SOC_1      1
+
+N$66               D6                2        A          1
+                   R_C0_R5_SPACE     SOC_1    SOC_1      1
+
+N$67               D7                2        A          1
+                   R_C1_R0_F8        SOC_1    SOC_1      1
+
+N$68               D8                2        A          1
+                   R_C1_R1_8         SOC_1    SOC_1      1
+
+N$69               D9                2        A          1
+                   R_C1_R2_U         SOC_1    SOC_1      1
+
+N$70               D10               2        A          1
+                   R_C1_R3_J         SOC_1    SOC_1      1
+
+N$71               D11               2        A          1
+                   R_C1_R4_M         SOC_1    SOC_1      1
+
+N$72               D12               2        A          1
+                   R_C1_R5_FN        SOC_1    SOC_1      1
+
+N$73               D13               2        A          1
+                   R_C2_R0_F9        SOC_1    SOC_1      1
+
+N$74               D14               2        A          1
+                   R_C2_R1_9         SOC_1    SOC_1      1
+
+N$75               D15               2        A          1
+                   R_C2_R2_I         SOC_1    SOC_1      1
+
+N$76               D16               2        A          1
+                   R_C2_R3_K         SOC_1    SOC_1      1
+
+N$77               D17               2        A          1
+                   R_C2_R4_<         SOC_1    SOC_1      1
+
+N$78               D18               2        A          1
+                   R_C2_R5_CTRL      SOC_1    SOC_1      1
+
+N$79               D19               2        A          1
+                   R_C3_R0_F10       SOC_1    SOC_1      1
+
+N$80               D20               2        A          1
+                   R_C3_R1_0         SOC_1    SOC_1      1
+
+N$81               D21               2        A          1
+                   R_C3_R2_O         SOC_1    SOC_1      1
+
+N$82               D22               2        A          1
+                   R_C3_R3_L         SOC_1    SOC_1      1
+
+N$83               D23               2        A          1
+                   R_C3_R4_>         SOC_1    SOC_1      1
+
+N$84               D24               2        A          1
+                   R_C3_R5_DOWN      SOC_1    SOC_1      1
+
+N$85               D25               2        A          1
+                   R_C4_R0_F11       SOC_1    SOC_1      1
+
+N$86               D26               2        A          1
+                   R_C4_R1_-         SOC_1    SOC_1      1
+
+N$87               D27               2        A          1
+                   R_C4_R2_P         SOC_1    SOC_1      1
+
+N$88               D28               2        A          1
+                   R_C4_R2_COLON     SOC_1    SOC_1      1
+
+N$89               D29               2        A          1
+                   R_C4_R4_?         SOC_1    SOC_1      1
+
+N$90               D30               2        A          1
+                   R_C4_R5_RIGHT     SOC_1    SOC_1      1
+
+N$91               D31               2        A          1
+                   R_C5_R0_F12       SOC_1    SOC_1      1
+
+N$92               D32               2        A          1
+                   R_C5_R1_=         SOC_1    SOC_1      1
+
+N$93               D33               2        A          1
+                   R_C5_R2_[         SOC_1    SOC_1      1
+
+N$94               D34               2        A          1
+                   R_C5_R2_'         SOC_1    SOC_1      1
+
+N$95               D35               2        A          1
+                   R_C5_R4_UP        SOC_1    SOC_1      1
+
+N$96               D36               2        A          1
+                   R_C6_R0_DEL       SOC_1    SOC_1      1
+
+N$97               D37               2        A          1
+                   R_C6_R1_]         SOC_1    SOC_1      1
+
+N$98               D38               2        A          1
+                   R_C6_R2_SHIFT     SOC_1    SOC_1      1
+
+N$99               D39               2        A          1
+                   R_C7_R0_MEDIA     SOC_1    SOC_1      1
+
+N$100              D40               2        A          1
+                   R_C7_R1_BACKSPACE SOC_1    SOC_1      1
+
+N$101              D41               2        A          1
+                   R_C7_R2_\         SOC_1    SOC_1      1
+
+N$102              D42               2        A          1
+                   R_C7_R2_ENTER     SOC_1    SOC_1      1
+
+N$103              J1                3        3          1
+                   R61               2        2          1
+
+N$104              J1                1        1          1
+                   R62               1        1          1
+
+N$105              R_ROTENC_GND_2    1        P          1
+                   U$1               C        C          1
+                   U$1               GND1     G          1
+                   U$1               GND2     G          1
+
+N$106              PAD2              1        P          1
+                   U$1               B        B          1
+
+N$107              PAD3              1        P          1
+                   U$1               A        A          1
+
+N$108              R59               1        1          1
+                   R_C0_R0_F7        LED_N    LED_N      1
+
+N$109              R60               1        1          1
+                   R_C0_R1_7         LED_N    LED_N      1
+
+N$110              R63               1        1          1
+                   R_C0_R2_Y         LED_N    LED_N      1
+
+N$111              R64               1        1          1
+                   R_C0_R3_H         LED_N    LED_N      1
+
+N$112              R65               1        1          1
+                   R_C0_R4_N         LED_N    LED_N      1
+
+N$113              R66               2        2          1
+                   U$5               GATE     GATE       1
+
+N$114              R67               1        1          1
+                   R_C1_R0_F8        LED_N    LED_N      1
+
+N$115              R68               1        1          1
+                   R_C1_R1_8         LED_N    LED_N      1
+
+N$116              R69               1        1          1
+                   R_C1_R2_U         LED_N    LED_N      1
+
+N$117              R70               1        1          1
+                   R_C1_R3_J         LED_N    LED_N      1
+
+N$118              R71               1        1          1
+                   R_C1_R4_M         LED_N    LED_N      1
+
+N$119              R72               1        1          1
+                   R_C1_R5_FN        LED_N    LED_N      1
+
+N$120              R73               1        1          1
+                   R_C2_R0_F9        LED_N    LED_N      1
+
+N$121              R74               1        1          1
+                   R_C2_R1_9         LED_N    LED_N      1
+
+N$122              R75               1        1          1
+                   R_C2_R2_I         LED_N    LED_N      1
+
+N$123              R76               1        1          1
+                   R_C2_R3_K         LED_N    LED_N      1
+
+N$124              R77               1        1          1
+                   R_C2_R4_<         LED_N    LED_N      1
+
+N$125              R78               1        1          1
+                   R_C2_R5_CTRL      LED_N    LED_N      1
+
+N$126              R79               1        1          1
+                   R_C3_R0_F10       LED_N    LED_N      1
+
+N$127              R80               1        1          1
+                   R_C3_R1_0         LED_N    LED_N      1
+
+N$128              R81               1        1          1
+                   R_C3_R2_O         LED_N    LED_N      1
+
+N$129              R82               1        1          1
+                   R_C3_R3_L         LED_N    LED_N      1
+
+N$130              R83               1        1          1
+                   R_C3_R4_>         LED_N    LED_N      1
+
+N$131              R84               1        1          1
+                   R_C3_R5_DOWN      LED_N    LED_N      1
+
+N$132              R85               1        1          1
+                   R_C4_R0_F11       LED_N    LED_N      1
+
+N$133              R86               1        1          1
+                   R_C4_R1_-         LED_N    LED_N      1
+
+N$134              R87               1        1          1
+                   R_C4_R2_P         LED_N    LED_N      1
+
+N$135              R88               1        1          1
+                   R_C4_R2_COLON     LED_N    LED_N      1
+
+N$136              R89               1        1          1
+                   R_C4_R4_?         LED_N    LED_N      1
+
+N$137              R90               1        1          1
+                   R_C4_R5_RIGHT     LED_N    LED_N      1
+
+N$138              R91               1        1          1
+                   R_C5_R0_F12       LED_N    LED_N      1
+
+N$139              R92               1        1          1
+                   R_C5_R1_=         LED_N    LED_N      1
+
+N$140              R93               1        1          1
+                   R_C5_R2_[         LED_N    LED_N      1
+
+N$141              R94               1        1          1
+                   R_C5_R2_'         LED_N    LED_N      1
+
+N$142              R95               1        1          1
+                   R_C5_R4_UP        LED_N    LED_N      1
+
+N$143              R96               1        1          1
+                   R_C6_R0_DEL       LED_N    LED_N      1
+
+N$144              R97               1        1          1
+                   R_C6_R1_]         LED_N    LED_N      1
+
+N$145              R98               1        1          1
+                   R_C6_R2_SHIFT     LED_N    LED_N      1
+
+N$146              R99               1        1          1
+                   R_C7_R0_MEDIA     LED_N    LED_N      1
+
+N$147              R100              1        1          1
+                   R_C7_R1_BACKSPACE LED_N    LED_N      1
+
+N$148              R101              1        1          1
+                   R_C7_R2_\         LED_N    LED_N      1
+
+N$149              R102              1        1          1
+                   R_C7_R2_ENTER     LED_N    LED_N      1
+
+N$150              R103              2        2          1
+                   U$2               GATE     GATE       1
+
+N$151              R_C0_R5_SPACE     LED_GND  GND        1
+                   U$5               DRAIN    DRAIN      1
+
+N$152              D43               1        C          1
+                   R106              2        2          1
+
+N$153              R106              1        1          1
+                   R_C0_R5_SPACE     LED_DIN  DIN        1
+
+N$154              R_3V3_RAW_TP      TP       TP         1
+                   U$4               RAW_BATT+ RAW_BATT+  1
+
+R_3V3              R_C0_R0_F7        LED_P    LED_P      1
+                   R_C0_R1_7         LED_P    LED_P      1
+                   R_C0_R2_Y         LED_P    LED_P      1
+                   R_C0_R3_H         LED_P    LED_P      1
+                   R_C0_R4_N         LED_P    LED_P      1
+                   R_C1_R0_F8        LED_P    LED_P      1
+                   R_C1_R1_8         LED_P    LED_P      1
+                   R_C1_R2_U         LED_P    LED_P      1
+                   R_C1_R3_J         LED_P    LED_P      1
+                   R_C1_R4_M         LED_P    LED_P      1
+                   R_C1_R5_FN        LED_P    LED_P      1
+                   R_C2_R0_F9        LED_P    LED_P      1
+                   R_C2_R1_9         LED_P    LED_P      1
+                   R_C2_R2_I         LED_P    LED_P      1
+                   R_C2_R3_K         LED_P    LED_P      1
+                   R_C2_R4_<         LED_P    LED_P      1
+                   R_C2_R5_CTRL      LED_P    LED_P      1
+                   R_C3_R0_F10       LED_P    LED_P      1
+                   R_C3_R1_0         LED_P    LED_P      1
+                   R_C3_R2_O         LED_P    LED_P      1
+                   R_C3_R3_L         LED_P    LED_P      1
+                   R_C3_R4_>         LED_P    LED_P      1
+                   R_C3_R5_DOWN      LED_P    LED_P      1
+                   R_C4_R0_F11       LED_P    LED_P      1
+                   R_C4_R1_-         LED_P    LED_P      1
+                   R_C4_R2_COLON     LED_P    LED_P      1
+                   R_C4_R2_P         LED_P    LED_P      1
+                   R_C4_R4_?         LED_P    LED_P      1
+                   R_C4_R5_RIGHT     LED_P    LED_P      1
+                   R_C5_R0_F12       LED_P    LED_P      1
+                   R_C5_R1_=         LED_P    LED_P      1
+                   R_C5_R2_'         LED_P    LED_P      1
+                   R_C5_R2_[         LED_P    LED_P      1
+                   R_C5_R4_UP        LED_P    LED_P      1
+                   R_C6_R0_DEL       LED_P    LED_P      1
+                   R_C6_R1_]         LED_P    LED_P      1
+                   R_C6_R2_SHIFT     LED_P    LED_P      1
+                   R_C7_R0_MEDIA     LED_P    LED_P      1
+                   R_C7_R1_BACKSPACE LED_P    LED_P      1
+                   R_C7_R2_ENTER     LED_P    LED_P      1
+                   R_C7_R2_\         LED_P    LED_P      1
+                   TP1               TP       TP         1
+                   U$4               3_3V     3_3V       1
+
+R_BATT+            C3                2        2          1
+                   R_C0_R5_SPACE     LED_VDD  VDD        1
+                   SW1               3        3          1
+                   U$4               BATT+    BATT+      1
+
+R_C0               R_C0_R0_F7        SOC_0    SOC_0      1
+                   R_C0_R1_7         SOC_0    SOC_0      1
+                   R_C0_R2_Y         SOC_0    SOC_0      1
+                   R_C0_R3_H         SOC_0    SOC_0      1
+                   R_C0_R4_N         SOC_0    SOC_0      1
+                   R_C0_R5_SPACE     SOC_0    SOC_0      1
+                   U$4               P0_09    P0_09      1
+                   U3                1        1          1
+
+R_C1               R_C1_R0_F8        SOC_0    SOC_0      1
+                   R_C1_R1_8         SOC_0    SOC_0      1
+                   R_C1_R2_U         SOC_0    SOC_0      1
+                   R_C1_R3_J         SOC_0    SOC_0      1
+                   R_C1_R4_M         SOC_0    SOC_0      1
+                   R_C1_R5_FN        SOC_0    SOC_0      1
+                   U$4               P0_10    P0_10      1
+                   U2                4        4          1
+
+R_C2               R_C2_R0_F9        SOC_0    SOC_0      1
+                   R_C2_R1_9         SOC_0    SOC_0      1
+                   R_C2_R2_I         SOC_0    SOC_0      1
+                   R_C2_R3_K         SOC_0    SOC_0      1
+                   R_C2_R4_<         SOC_0    SOC_0      1
+                   R_C2_R5_CTRL      SOC_0    SOC_0      1
+                   U$4               P1_11    P1_11      1
+                   U2                6        6          1
+
+R_C3               R_C3_R0_F10       SOC_0    SOC_0      1
+                   R_C3_R1_0         SOC_0    SOC_0      1
+                   R_C3_R2_O         SOC_0    SOC_0      1
+                   R_C3_R3_L         SOC_0    SOC_0      1
+                   R_C3_R4_>         SOC_0    SOC_0      1
+                   R_C3_R5_DOWN      SOC_0    SOC_0      1
+                   U$4               P1_13    P1_13      1
+                   U2                3        3          1
+
+R_C4               R_C4_R0_F11       SOC_0    SOC_0      1
+                   R_C4_R1_-         SOC_0    SOC_0      1
+                   R_C4_R2_COLON     SOC_0    SOC_0      1
+                   R_C4_R2_P         SOC_0    SOC_0      1
+                   R_C4_R4_?         SOC_0    SOC_0      1
+                   R_C4_R5_RIGHT     SOC_0    SOC_0      1
+                   U$4               P1_15    P1_15      1
+                   U2                1        1          1
+
+R_C5               R_C5_R0_F12       SOC_0    SOC_0      1
+                   R_C5_R1_=         SOC_0    SOC_0      1
+                   R_C5_R2_'         SOC_0    SOC_0      1
+                   R_C5_R2_[         SOC_0    SOC_0      1
+                   R_C5_R4_UP        SOC_0    SOC_0      1
+                   U$4               P0_02    P0_02      1
+                   U1                4        4          1
+
+R_C6               R_C6_R0_DEL       SOC_0    SOC_0      1
+                   R_C6_R1_]         SOC_0    SOC_0      1
+                   R_C6_R2_SHIFT     SOC_0    SOC_0      1
+                   U$4               P0_29    P0_29      1
+                   U1                6        6          1
+
+R_C7               R_C7_R0_MEDIA     SOC_0    SOC_0      1
+                   R_C7_R1_BACKSPACE SOC_0    SOC_0      1
+                   R_C7_R2_ENTER     SOC_0    SOC_0      1
+                   R_C7_R2_\         SOC_0    SOC_0      1
+                   U$4               P0_31    P0_31      1
+                   U1                3        3          1
+
+R_E_101            R_P101_TP         TP       TP         1
+                   U$4               P1_01    P1_01      1
+                   U3                4        4          1
+
+R_E_102            R_P102_TP         TP       TP         1
+                   U$4               P1_02    P1_02      1
+                   U3                6        6          1
+
+R_GND              C1                2        2          1
+                   C2                2        2          1
+                   C3                1        1          1
+                   H1                B2,8     MOUNT      1
+                   H2                B2,8     MOUNT      1
+                   H3                B2,8     MOUNT      1
+                   H4                B2,8     MOUNT      1
+                   H5                B2,8     MOUNT      1
+                   H6                B2,8     MOUNT      1
+                   H7                B2,8     MOUNT      1
+                   J1                2        2          1
+                   R104              2        2          1
+                   R107              2        2          1
+                   SW2               3        3          1
+                   SW2               4        4          1
+                   U$2               SOURCE   SOURCE     1
+                   U$3               2        2          1
+                   U$4               GND_0    GND_0      1
+                   U$4               GND_1    GND_1      1
+                   U$4               GND_2    GND_2      1
+                   U$4               GND_3    GND_3      1
+                   U$5               SOURCE   SOURCE     1
+                   U1                2        2          1
+                   U2                2        2          1
+                   U3                2        2          1
+                   U4                2        2          1
+                   U5                2        2          1
+                   U6                2        2          1
+
+R_JST_BATT+        SW1               1        1          1
+                   U$3               1        1          1
+
+R_LED_DRAIN        R100              2        2          1
+                   R101              2        2          1
+                   R102              2        2          1
+                   R105              2        2          1
+                   R59               2        2          1
+                   R60               2        2          1
+                   R63               2        2          1
+                   R64               2        2          1
+                   R65               2        2          1
+                   R67               2        2          1
+                   R68               2        2          1
+                   R69               2        2          1
+                   R70               2        2          1
+                   R71               2        2          1
+                   R72               2        2          1
+                   R73               2        2          1
+                   R74               2        2          1
+                   R75               2        2          1
+                   R76               2        2          1
+                   R77               2        2          1
+                   R78               2        2          1
+                   R79               2        2          1
+                   R80               2        2          1
+                   R81               2        2          1
+                   R82               2        2          1
+                   R83               2        2          1
+                   R84               2        2          1
+                   R85               2        2          1
+                   R86               2        2          1
+                   R87               2        2          1
+                   R88               2        2          1
+                   R89               2        2          1
+                   R90               2        2          1
+                   R91               2        2          1
+                   R92               2        2          1
+                   R93               2        2          1
+                   R94               2        2          1
+                   R95               2        2          1
+                   R96               2        2          1
+                   R97               2        2          1
+                   R98               2        2          1
+                   R99               2        2          1
+
+R_LED_PWM_GATE     R103              1        1          1
+                   R104              1        1          1
+                   U$4               P0_08    P0_08      1
+                   U4                3        3          1
+
+R_R0               D1                1        C          1
+                   D13               1        C          1
+                   D19               1        C          1
+                   D25               1        C          1
+                   D31               1        C          1
+                   D36               1        C          1
+                   D39               1        C          1
+                   D7                1        C          1
+                   U6                3        3          1
+
+R_R1               D14               1        C          1
+                   D2                1        C          1
+                   D20               1        C          1
+                   D26               1        C          1
+                   D32               1        C          1
+                   D37               1        C          1
+                   D40               1        C          1
+                   D8                1        C          1
+                   U$4               P1_06    P1_06      1
+                   U6                1        1          1
+
+R_R2               D15               1        C          1
+                   D21               1        C          1
+                   D27               1        C          1
+                   D3                1        C          1
+                   D33               1        C          1
+                   D38               1        C          1
+                   D41               1        C          1
+                   D9                1        C          1
+                   U$4               P0_11    P0_11      1
+                   U$4               P1_04    P1_04      1
+                   U5                4        4          1
+
+R_R3               D10               1        C          1
+                   D16               1        C          1
+                   D22               1        C          1
+                   D28               1        C          1
+                   D34               1        C          1
+                   D4                1        C          1
+                   D42               1        C          1
+                   U$4               P1_00    P1_00      1
+                   U5                6        6          1
+
+R_R4               D11               1        C          1
+                   D17               1        C          1
+                   D23               1        C          1
+                   D29               1        C          1
+                   D35               1        C          1
+                   D5                1        C          1
+                   U$4               P0_24    P0_24      1
+                   U5                3        3          1
+
+R_R5               D12               1        C          1
+                   D18               1        C          1
+                   D24               1        C          1
+                   D30               1        C          1
+                   D6                1        C          1
+                   U$4               P0_22    P0_22      1
+                   U5                1        1          1
+
+R_RESET            SW2               1        1          1
+                   SW2               2        2          1
+                   U$4               RESET    RESET      1
+                   U1                1        1          1
+
+R_ROTENC_SIG_A_JST C2                1        1          1
+                   R62               2        2          1
+                   U$4               P0_20    P0_20      1
+                   U4                4        4          1
+
+R_ROTENC_SIG_B_JST C1                1        1          1
+                   R61               1        1          1
+                   U$4               P0_17    P0_17      1
+                   U4                6        6          1
+
+R_STS_LED_CTRL     R107              1        1          1
+                   R66               1        1          1
+                   R_P107_TP         TP       TP         1
+                   U$4               P1_07    P1_07      1
+                   U3                3        3          1
+
+R_STS_LED_DIN      D43               2        A          1
+                   U$4               P0_06    P0_06      1
+                   U4                1        1          1
+
